@@ -1,0 +1,108 @@
+/* ===== ОБЩИЕ СТИЛИ ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background: #f5efe4;          /* цвет старого пергамента */
+  color: #3b2a1a;               /* тёмно-коричневый текст */
+  line-height: 1.6;
+}
+
+.container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+/* ===== ШАПКА ===== */
+.header {
+  background: #4a2c14;                       /* коричневый как земля */
+  position: sticky; top: 0; z-index: 10;
+  box-shadow: 0 3px 12px rgba(0,0,0,.4);
+}
+.header__inner { display: flex; justify-content: space-between; align-items: center; padding: 14px 20px; }
+
+.logo { color: #e8b94a; text-decoration: none; font-size: 26px; font-weight: bold; letter-spacing: 2px; }
+.logo__emoji { font-size: 30px; margin-right: 6px; }
+
+.nav__link {
+  color: #f5efe4; text-decoration: none;
+  margin-left: 18px; padding: 6px 10px; border-radius: 8px;
+}
+.nav__link:hover { background: rgba(232,185,74,.2); color: #e8b94a; }
+.nav__link--btn { background: #e8b94a; color: #3b2a1a; font-weight: bold; }
+.nav__link--btn:hover { background: #f0c96b; color: #3b2a1a; }
+
+/* ===== ГЛАВНЫЙ ЭКРАН ===== */
+.hero { position: relative; text-align: center; color: #fff; }
+.hero__img { width: 100%; height: 480px; object-fit: cover; filter: brightness(.55); display: block; }
+.hero__content {
+  position: absolute; inset: 0;
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+  padding: 20px;
+}
+.hero__title { font-size: 72px; letter-spacing: 8px; text-shadow: 3px 3px 10px #000; }
+.hero__subtitle { font-size: 24px; color: #e8b94a; margin-top: 6px; }
+.hero__text { max-width: 620px; margin-top: 18px; font-size: 17px; text-shadow: 1px 1px 4px #000; }
+
+/* ===== КНОПКА ===== */
+.btn {
+  display: inline-block; margin-top: 24px; padding: 14px 34px;
+  background: #e8b94a; color: #3b2a1a; text-decoration: none;
+  font-weight: bold; border-radius: 40px; font-size: 18px;
+  box-shadow: 0 5px 18px rgba(0,0,0,.4);
+  transition: transform .2s;
+}
+.btn:hover { transform: scale(1.08) rotate(-2deg); }
+
+/* ===== СЕКЦИИ ===== */
+.section { padding: 60px 0; }
+.section__title { font-size: 36px; text-align: center; margin-bottom: 14px; color: #4a2c14; }
+.section__desc { text-align: center; color: #7a5c3d; margin-bottom: 30px; font-style: italic; }
+
+/* ===== КАРТОЧКИ УСЛУГ ===== */
+.cards { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }
+.card {
+  background: #fff; border-radius: 16px; padding: 28px;
+  width: 32%; min-width: 260px; text-align: center;
+  box-shadow: 0 4px 14px rgba(74,44,20,.15);
+  transition: transform .2s;
+}
+.card:hover { transform: translateY(-8px); }
+.card__emoji { font-size: 46px; margin-bottom: 12px; }
+.card h3 { color: #4a2c14; margin-bottom: 10px; }
+
+/* ===== ПРАЙС ===== */
+.prais { background: #e8b94a; padding-top: 50px; }
+.price-list { list-style: none; max-width: 760px; margin: 30px auto 0; font-size: 18px; }
+.price-list li { display: flex; align-items: baseline; padding: 12px 6px; border-bottom: 2px dashed #4a2c14; }
+.price-list__dots { flex: 1; margin: 0 10px; }
+.price-list li b { color: #7a3b0e; white-space: nowrap; }
+
+/* ===== ТЕХНИКА / ГАЛЕРЕЯ ===== */
+.gallery { max-width: 820px; margin: 0 auto 40px; text-align: center; }
+.gallery__img { width: 100%; border-radius: 16px; box-shadow: 0 6px 20px rgba(74,44,20,.3); }
+.gallery figcaption { margin-top: 10px; font-style: italic; color: #7a5c3d; }
+
+/* ===== ОТЗЫВЫ ===== */
+.otzyvy { background: #4a2c14; }
+.otzyvy .section__title { color: #e8b94a; }
+.review {
+  max-width: 700px; margin: 26px auto; padding: 24px 30px;
+  background: rgba(255,255,255,.07); border-left: 5px solid #e8b94a;
+  border-radius: 12px; color: #f5efe4; font-size: 18px; font-style: italic;
+}
+.review footer { margin-top: 12px; font-style: normal; color: #e8b94a; }
+.stars { color: gold; letter-spacing: 3px; }
+
+/* ===== КОНТАКТЫ ===== */
+.kontakty .section__title { margin-bottom: 20px; }
+.contacts { text-align: center; font-size: 19px; line-height: 2.2; }
+.contacts a { color: #7a3b0e; }
+
+/* ===== ФУТЕР ===== */
+.footer { background: #2d1a0c; color: #cdb89a; text-align: center; padding: 26px 0; font-size: 15px; }
+.footer__small { margin-top: 6px; font-size: 13px; color: #8f7a5c; }
+
+/* ===== АДАПТИВНОСТЬ ===== */
+@media (max-width: 720px) {
+  .hero__title { font-size: 40px; letter-spacing: 3px; }
+  .nav__link { margin-left: 8px; font-size: 14px; }
+  .card { width: 100%; }
+}
